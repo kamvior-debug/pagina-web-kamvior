@@ -167,13 +167,14 @@ onUnmounted(() => {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: var(--white);
-  border-bottom: 1px solid var(--line);
+  background: #eef3fb;
+  border-bottom: 1px solid rgba(9, 14, 26, 0.08);
+  backdrop-filter: none;
 }
 
 .accent {
-  height: 3px;
-  background: var(--teal);
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
 }
 
 .header-bar {
@@ -196,10 +197,10 @@ onUnmounted(() => {
   justify-content: center;
   width: 44px;
   height: 44px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid rgba(9, 14, 26, 0.18);
   border-radius: 12px;
-  background: var(--white);
-  color: var(--navy);
+  background: transparent;
+  color: var(--color-ink-950);
 }
 
 .nav-panel {
@@ -218,7 +219,7 @@ onUnmounted(() => {
   left: 0;
   padding: 0.75rem 1.25rem 2rem;
   overflow: auto;
-  background: var(--white);
+  background: #eef3fb;
 }
 
 .nav-links {
@@ -232,13 +233,18 @@ onUnmounted(() => {
   min-height: 48px;
   padding: 0.35rem 0.15rem;
   border-radius: 8px;
-  color: var(--navy);
+  color: #3a4860;
   font-weight: 600;
   text-decoration: none;
 }
 
+.nav-link:hover {
+  color: var(--color-indigo-600);
+}
+
 .nav-link[aria-current='true'] {
-  color: var(--teal-text);
+  color: var(--color-ink-950);
+  box-shadow: inset 0 -2px 0 var(--color-indigo-600);
 }
 
 .nav-cta {
@@ -280,11 +286,11 @@ onUnmounted(() => {
 
   .nav-link[aria-current='true'] {
     border-radius: 0;
-    box-shadow: inset 0 -2px 0 var(--teal);
+    box-shadow: inset 0 -2px 0 var(--color-indigo-600);
   }
 
   .nav-link:hover {
-    color: var(--teal-text);
+    color: var(--color-indigo-600);
   }
 
   .nav-cta {

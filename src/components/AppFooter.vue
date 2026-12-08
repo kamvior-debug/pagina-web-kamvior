@@ -51,8 +51,9 @@ const logoMissing = ref(false)
 <style scoped>
 .site-footer {
   padding: 4.25rem 0 2rem;
-  background: var(--navy);
-  color: var(--on-navy);
+  background: var(--color-ink-900);
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
 }
 
 .footer-grid {
@@ -69,13 +70,13 @@ const logoMissing = ref(false)
 .identity a {
   display: inline-flex;
   margin-bottom: 0.65rem;
-  padding: 0.55rem 0.75rem 0.45rem;
+  padding: 0.4rem 0.7rem 0.35rem;
+  background: #eef3fb;
   border-radius: 14px;
-  background: var(--white);
 }
 
 .name {
-  color: var(--navy);
+  color: var(--color-text);
   font-weight: 700;
   letter-spacing: 0.08em;
 }
@@ -87,7 +88,7 @@ const logoMissing = ref(false)
 
 .footer-label {
   margin-bottom: 1rem;
-  color: var(--white);
+  color: var(--color-text);
   font-size: 1rem;
   font-weight: 700;
 }
@@ -97,13 +98,13 @@ li + li {
 }
 
 a {
-  color: var(--white);
+  color: var(--color-text);
   font-size: 1.05rem;
   text-decoration: none;
 }
 
 a:hover {
-  color: var(--teal);
+  color: var(--color-accent);
 }
 
 .identity a:hover {
@@ -111,14 +112,14 @@ a:hover {
 }
 
 a:focus-visible {
-  outline-color: var(--white);
+  outline-color: var(--color-focus);
 }
 
 .legal {
   margin-top: 2.75rem;
   padding-top: 1.25rem;
   border-top: 1px solid rgba(255, 255, 255, 0.16);
-  color: var(--on-navy);
+  color: var(--color-text-soft);
   font-size: 1rem;
 }
 

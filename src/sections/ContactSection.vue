@@ -42,9 +42,10 @@ function onSubmit() {
   <section id="contacto" class="section">
     <div class="container contact-grid">
       <div>
-        <h2>Cuéntanos qué necesita tu negocio</h2>
+        <p class="kicker">Contacto</p>
+        <h2>Cuéntanos qué necesita tu empresa</h2>
         <p class="lead">
-          Conversemos sobre tu idea y encontremos una solución adaptada a tus necesidades.
+          Un mensaje basta para conversar software, automatización, reportes o una página web.
         </p>
         <div class="direct">
           <p class="direct-label">WhatsApp</p>
@@ -89,7 +90,7 @@ function onSubmit() {
               v-model="form.need"
               name="need"
               maxlength="800"
-              placeholder="Por ejemplo, un dashboard de ventas o automatizar un Excel."
+              placeholder="Por ejemplo, un agente para consultas o un reporte de ventas."
               aria-required="true"
               :aria-invalid="Boolean(errors.necesidad)"
               :aria-describedby="errors.necesidad ? 'necesidad-error' : undefined"
@@ -110,8 +111,33 @@ function onSubmit() {
 </template>
 
 <style scoped>
+.section {
+  background: #ffffff;
+  color: var(--color-ink-950);
+}
+
+.section h2,
+.phone {
+  color: var(--color-ink-950);
+}
+
+.kicker {
+  margin-bottom: 0.7rem;
+  color: var(--color-indigo-600);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
 h2 {
   font-size: clamp(1.75rem, 3vw, 2.4rem);
+}
+
+.lead,
+.direct .fine,
+.form-status {
+  color: #3a4860;
 }
 
 .contact-grid {
@@ -127,7 +153,7 @@ h2 {
 }
 
 .direct-label {
-  color: var(--teal-text);
+  color: var(--color-indigo-600);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -135,15 +161,21 @@ h2 {
 }
 
 .phone {
-  color: var(--navy);
+  color: var(--color-ink-950);
   font-size: 1.35rem;
   font-weight: 700;
   letter-spacing: -0.03em;
   text-decoration: none;
 }
 
-.phone:hover {
-  color: var(--teal-text);
+.phone:hover,
+.direct .text-link,
+.form-status a {
+  color: var(--color-indigo-600);
+}
+
+.direct a:focus-visible {
+  outline-color: var(--color-focus);
 }
 
 .direct .fine {
@@ -151,13 +183,20 @@ h2 {
   max-width: 36ch;
 }
 
+.form .fine {
+  color: var(--color-ink-950);
+  font-weight: 700;
+}
+
 .form {
   display: grid;
   gap: 1rem;
   padding: 1.2rem;
-  border: 1px solid var(--line);
-  border-radius: 18px;
-  background: var(--white);
+  border: 1px solid rgba(9, 14, 26, 0.12);
+  border-radius: var(--radius-card);
+  background: #ffffff;
+  box-shadow: 0 16px 36px rgba(9, 14, 26, 0.06);
+  color: var(--color-ink-950);
 }
 
 .fields {
@@ -181,10 +220,10 @@ textarea {
   width: 100%;
   min-height: 48px;
   padding: 0.75rem 0.85rem;
-  border: 1px solid var(--line-strong);
+  border: 1px solid rgba(9, 14, 26, 0.18);
   border-radius: 12px;
-  background: var(--white);
-  color: var(--navy);
+  background: #f8fafc;
+  color: var(--color-ink-950);
 }
 
 textarea {
@@ -192,26 +231,34 @@ textarea {
   resize: vertical;
 }
 
+input::placeholder,
+textarea::placeholder {
+  color: #4a5870;
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  border-color: var(--color-accent);
+}
+
 .field.is-invalid input,
 .field.is-invalid select,
 .field.is-invalid textarea {
-  border-color: var(--danger);
+  border-color: #9f1239;
 }
 
 .field-error,
 .form-alert {
-  color: var(--danger);
+  color: #9f1239;
   font-size: 0.875rem;
   font-weight: 600;
 }
 
 .form-status {
-  color: var(--navy);
   font-size: 0.92rem;
 }
 
 .form-status a {
-  color: var(--teal-text);
   font-weight: 700;
 }
 

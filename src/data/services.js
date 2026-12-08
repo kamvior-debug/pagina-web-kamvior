@@ -1,35 +1,38 @@
-// Cada servicio usa un nombre de ícono de Lucide.
-// Si agregas una categoría, incluye ese nombre también en ServicesSection.vue.
-
 export const services = [
   {
-    id: 'desarrollo-software',
-    title: 'Desarrollo de software',
-    description: 'Sistemas a la medida de tu operación.',
-    icon: 'Code',
+    id: 'agentes',
+    index: '01',
+    title: 'Agentes de IA',
+    text: 'Asistentes que ejecutan tareas, analizan información y te ayudan a tomar decisiones.',
   },
   {
-    id: 'dashboards-reporteria',
-    title: 'Dashboards y reportería',
-    description: 'Indicadores y reportes en un solo lugar, también en Power BI.',
-    icon: 'LayoutDashboard',
-  },
-  {
-    id: 'procesamiento-datos',
-    title: 'Procesamiento de datos',
-    description: 'Ordenamos y preparamos la información de tu negocio.',
-    icon: 'Database',
+    id: 'chatbots',
+    index: '02',
+    title: 'Chatbots inteligentes',
+    text: 'Atención automática y conversaciones naturales para tus clientes.',
   },
   {
     id: 'automatizacion',
-    title: 'Automatización',
-    description: 'Menos tareas repetitivas en Excel y documentos.',
-    icon: 'Workflow',
+    index: '03',
+    title: 'Automatización de procesos',
+    text: 'Conecta tus herramientas y optimiza tareas recurrentes.',
   },
   {
-    id: 'agentes',
-    title: 'Agentes',
-    description: 'Chatbots que atienden con la información de tu negocio.',
-    icon: 'Bot',
+    id: 'reportes',
+    index: '04',
+    title: 'Reportes y dashboards',
+    text: 'Visualiza el rendimiento de tu negocio con indicadores clave.',
+  },
+  {
+    id: 'software',
+    index: '05',
+    title: 'Software a medida',
+    text: 'Sistemas diseñados según las necesidades de tu operación.',
+  },
+  {
+    id: 'web',
+    index: '06',
+    title: 'Desarrollo web',
+    text: 'Sitios y plataformas modernas, rápidas y enfocadas en tus objetivos.',
   },
 ]

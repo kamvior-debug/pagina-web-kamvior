@@ -5,10 +5,7 @@ import AppFooter from './components/AppFooter.vue'
 import HeroSection from './sections/HeroSection.vue'
 import ServicesSection from './sections/ServicesSection.vue'
 import SolutionsSection from './sections/SolutionsSection.vue'
-import BenefitsSection from './sections/BenefitsSection.vue'
 import ProcessSection from './sections/ProcessSection.vue'
-import AboutSection from './sections/AboutSection.vue'
-import FaqSection from './sections/FaqSection.vue'
 import ContactSection from './sections/ContactSection.vue'
 
 let revealFrame = 0
@@ -55,12 +52,9 @@ onUnmounted(() => stopReveal())
   <AppHeader />
   <main id="contenido">
     <HeroSection />
-    <AboutSection />
     <ServicesSection />
     <SolutionsSection />
-    <BenefitsSection />
     <ProcessSection />
-    <FaqSection />
     <ContactSection />
   </main>
   <AppFooter />

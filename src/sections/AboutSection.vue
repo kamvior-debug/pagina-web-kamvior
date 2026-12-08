@@ -47,7 +47,7 @@ h2 {
 
 article {
   padding-top: 0.9rem;
-  border-top: 2px solid var(--teal);
+  border-top: 2px solid var(--color-accent);
 }
 
 h3 {
